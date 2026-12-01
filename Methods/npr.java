@@ -19,6 +19,6 @@ public class npr {
 
         int npr = fact(n)/fact(n-r);
         System.out.println("npr: " + npr);
- 
+     sc.close();
 }
 }

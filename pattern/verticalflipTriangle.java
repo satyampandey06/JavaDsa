@@ -20,5 +20,6 @@ public class verticalflipTriangle {
             }
             System.out.println();
         }
+        sc.close();
     }
 }
