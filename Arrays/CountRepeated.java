@@ -14,13 +14,13 @@ public class CountRepeated {
         }
         System.out.println("Enter target element : ");
         int target = sc.nextInt();
-        int flag = 0;
+        int count = 0;
         for(int i=0; i<n; i++){
             if(target == arr[i]){
-              flag+=1;
+              count+=1;
             }
         }
-        if(flag!=0){
+        if(count!=0){
             System.out.println("The " + target + " Element is in array "+ flag + " times.");
         }
         else{
