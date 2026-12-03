@@ -21,7 +21,7 @@ public class CountRepeated {
             }
         }
         if(count!=0){
-            System.out.println("The " + target + " Element is in array "+ flag + " times.");
+            System.out.println("The " + target + " Element is in array "+ count + " times.");
         }
         else{
             System.out.println(target+ " is not appeared in this array");
