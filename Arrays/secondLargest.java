@@ -17,11 +17,11 @@ public class secondLargest {
 
         for(int i=0; i<n; i++){
             if(Largest< arr[i]){
-                
+                secondLargest = Largest;
                 Largest = arr[i];
                 
             }
-            if(Largest>arr[i] && secondLargest<arr[i]){
+            else if(Largest>arr[i] && secondLargest<arr[i]){
                 secondLargest = arr[i];
             }
             
