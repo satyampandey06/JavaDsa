@@ -19,10 +19,6 @@ public class lengthOfString {
         catch(StringIndexOutOfBoundsException e){
             System.out.println("length of string is: "+count);
         }
-        
-
-        
-        
         sc.close();
     }
 }
