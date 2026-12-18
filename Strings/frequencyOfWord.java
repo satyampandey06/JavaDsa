@@ -42,7 +42,6 @@ public class frequencyOfWord {
                     currentWord = "";
                 }
             }
-
             System.out.println(word + ": " + count);
         }
     }
